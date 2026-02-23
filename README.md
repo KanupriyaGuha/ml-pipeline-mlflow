@@ -6,7 +6,7 @@ salary categories using MLflow for experiment tracking and
 FastAPI for model serving.
 
 ## Live API
-[Add your deployed link here]
+(http://localhost:8000/docs)
 
 ## Architecture
 Data → Feature Engineering → MLflow Experiment Tracking → 
