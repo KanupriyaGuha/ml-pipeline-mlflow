@@ -33,8 +33,7 @@ and artifacts logged automatically.
 python train.py
 
 ### View MLflow dashboard
-mlflow ui
-
+mlflow ui - http://127.0.0.1:5000
 ### Start the API
 python api.py
 
